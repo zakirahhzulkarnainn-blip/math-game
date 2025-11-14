@@ -1,0 +1,132 @@
+/* Background gradient */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #c08bff, #efd9ff);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Floating background shapes */
+.floating-shapes .shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(50px);
+    animation: float 6s infinite ease-in-out alternate;
+}
+
+.s1 {
+    width: 200px; height: 200px;
+    background: #f1d1ff;
+    top: -40px; left: -40px;
+}
+
+.s2 {
+    width: 250px; height: 250px;
+    background: #d0a2ff;
+    bottom: -60px; right: -30px;
+}
+
+.s3 {
+    width: 180px; height: 180px;
+    background: #e8b3ff;
+    top: 40%; left: 65%;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(20px); }
+}
+
+/* Glass Card */
+.game-box {
+    width: 420px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    box-shadow: 0 0 25px rgba(147, 88, 245, 0.4);
+}
+
+/* Timer Circle */
+.timer-circle {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: auto;
+}
+
+.timer-circle svg {
+    width: 120px;
+    height: 120px;
+    transform: rotate(-90deg);
+}
+
+.timer-circle circle {
+    fill: none;
+    stroke: #ffffff55;
+    stroke-width: 12;
+    stroke-linecap: round;
+
+    stroke-dasharray: 315;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1s linear;
+}
+
+/* Timer text */
+.timer-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background: #ffffff45;
+    border-radius: 10px;
+    margin: 20px 0 15px 0;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(135deg, #9b5bff, #cfa1ff);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* Input */
+input {
+    width: 85%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 12px;
+    border: 2px solid #e8c6ff;
+    background: #fff;
+    color: #6b3aa8;
+    font-size: 18px;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #b47bff, #8f46ff);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(114, 33, 255, 0.4);
+    cursor: pointer;
+}

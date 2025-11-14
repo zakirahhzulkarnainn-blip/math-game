@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Division Math Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="floating-shapes">
+    <div class="shape s1"></div>
+    <div class="shape s2"></div>
+    <div class="shape s3"></div>
+</div>
+
+<div class="game-box">
+    <h2>Division Math Game</h2>
+
+    <!-- TIMER CIRCLE -->
+    <div class="timer-circle">
+        <svg>
+            <circle cx="60" cy="60" r="50"></circle>
+        </svg>
+        <div class="timer-text" id="timer">10</div>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <p id="question">Loading question...</p>
+
+    <input type="number" id="answer" placeholder="Enter your answer">
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="feedback"></p>
+
+    <p id="score">Score: 0</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
